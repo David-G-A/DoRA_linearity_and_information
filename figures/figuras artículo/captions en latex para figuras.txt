@@ -1,0 +1,64 @@
+
+FIGURA 1.
+
+\begingroup
+
+\fontsize{10pt}{12pt}\selectfont
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+
+\parbox{170mm}{%
+
+\textbf{Figure 1. Signaling mechanisms and the effect of normalization on dose--response alignment (DoRA).} (A) Schematic representation of the two signaling mechanisms considered: activation (left) and derepression (right), both described using a two-tier model. The diagrams illustrate stimulus binding to the receptor and the subsequent regulation of the downstream response protein by the receptor. (B) Schematic representation of how total-protein and effective-range normalizations affect the alignment between dose--response curves of receptor occupancy and downstream response. The left subpanel shows the unnormalized dose--response curves, with vertical arrows indicating the total protein abundance ($Y_T$, green arrow) and the effective response range (purple arrow). The right panels show the normalized curves under each scheme; the gray area between them illustrates the distance used to quantify dose--response alignment. (C, D) Effects of (C) total-protein and (D) effective-range normalization on the dose--response curves in the activation mechanism, for different values of the ratio $K_Y/X_T$. The colorbar indicates the value of this ratio. The dose--response curves for the derepression mechanism are shown in Figure S1. (E) DoRA values obtained for different values of the ratio $K_Y/X_T$ in both the activation and derepression mechanisms for the two normalization schemes.
+
+}
+\endgroup
+
+
+
+FIGURA 2.
+
+\begingroup
+
+\fontsize{10pt}{12pt}\selectfont
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+
+\parbox{170mm}{%
+
+\textbf{Figure 2. Effects of normalization on dose--response alignment, occupancy--response linearity, and information transmission.} (A) Steady-state downstream response, $Y^*_{\mathrm{SS}}$, as a function of steady-state receptor occupancy, $X^*_{\mathrm{SS}}$, for different values of the ratio $K_Y/X_T$. The colorbar indicates the value of this ratio. (B) Unnormalized dose--response curve of the downstream response, $Y^*_{\mathrm{SS}}$ as a function of stimulus concentration, with vertical arrows indicating the total protein abundance ($Y_T$, green arrow) and the effective response range (purple arrow). (C, D) Normalized dose--response curves of the downstream response as a function of stimulus concentration under effective-range and total-protein normalization, respectively. Effective-range normalization maps the minimum and maximum response values over the stimulus range considered to 0 and 1, respectively, whereas total-protein normalization scales the response relative to its total possible range, $Y_T$. (E, F) Normalized occupancy--response relationships under effective-range and total-protein normalization, respectively. (G) DoRA under total-protein and effective-range normalization, mutual information, response range, and noise (average Fano factor) as functions of $K_Y/X_T$. All quantities in G were normalized to their respective maximum values. The activation mechanism is shown in all panels; the derepression mechanism exhibits qualitatively similar behavior. (Figs. S2, S3 and S4).
+
+}
+\endgroup
+
+
+FIGURA 3.
+
+\begingroup
+
+\fontsize{10pt}{12pt}\selectfont
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+
+\parbox{84mm}{%
+
+\textbf{Figure 3. Effects of occupancy--response linearity and response range on dose--response alignment and information transmission in a push-pull signaling mechanism.} (A) Schematic representation of the push-pull mechanism, resulting from the concerted action of activation and derepression. (B, C) DoRA as a function of the rates $k_5$ and $k_6$, with the response range maximized ($k_3=k_4=0$), under effective-range and total-protein normalization, respectively. (D, E) DoRA as a function of the basal rates $k_3$ and $k_4$, with occupancy--response linearity maximized ($k_5=k_6$), under effective-range and total-protein normalization, respectively. (F) Mutual information as a function of $k_5$ and $k_6$, with the response range maximized ($k_3=k_4=0$). (G) Mutual information as a function of the basal rates $k_3$ and $k_4$, with occupancy--response linearity maximized ($k_5=k_6$). The colorbar indicates DoRA and mutual information in panels (B--E) and (F, G).
+
+}
+\endgroup
+
+
+FIGURA 4.
+
+\begingroup
+
+\fontsize{10pt}{12pt}\selectfont
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+
+\parbox{170mm}{%
+
+\textbf{Figure 4. Information landscapes as a function of occupancy--response linearity, response range, and noise.} (A--C) Two-dimensional projections of the information landscape, showing mutual information (colorbar) as a function of (A) occupancy--response linearity and response range, (B) occupancy--response linearity and noise, and (C) response range and noise. Response range is expressed relative to the total available response, $Y_T$, and noise is quantified by the average Fano factor. (D--F) Two-dimensional projections of the information landscape for systems with mutual information values centered around 3.5 bits ($3.5 \pm 0.1$ bits). (D) Occupancy--response linearity versus response range, with noise represented by the colorbar. (E) Occupancy--response linearity versus noise, with response range represented by the colorbar. (F) Response range versus noise, with occupancy--response linearity represented by the colorbar.
+
+}
+\endgroup

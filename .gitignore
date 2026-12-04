@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+venv/
+.venv/
+env/
+doctorado/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+
+# Generated files
+*.egg-info/
+build/
+dist/
+
+# Large stochastic simulation files
+data/push-pull/k3k4_zero_vary_k5k6/stochastic.npz
+data/push-pull/k5k6_equal_vary_k3k4/stochastic.npz
+data/push-pull/dimensionless_abr/stochastic.npz
